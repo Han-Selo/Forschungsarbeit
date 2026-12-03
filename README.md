@@ -1,6 +1,6 @@
 # Forschungsarbeit
 
-# [Paper Title]
+# Subsurface Lesion Detection in Soft Tissue Phantoms: A Comparative Study of RANSAC and CNN Using Tactile Sensing
 
 **Selahaddin Inan**, Yueyang Zhang  
 MITI Lab, Technical University of Munich (TUM), 2026
