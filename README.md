@@ -5,7 +5,7 @@
 **Selahaddin Inan**, Yueyang Zhang  
 MITI Lab, Technical University of Munich (TUM), 2026
 
-**[Read the paper (PDF)](./Forschungsarbeit (3).pdf)**
+**[Read the paper (PDF)](<./Forschungsarbeit (3).pdf>)**
 
 > This paper has not yet been peer-reviewed.
 
